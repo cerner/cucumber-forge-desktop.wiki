@@ -41,8 +41,12 @@ Assuming you have the [latest version of Cucumber Forge](https://github.com/cern
 2. Click the Open Folder icon in the upper right to select your sources folder.
    - For this project, select the cloned folder that was clone in the above part.
    - For java-based projects, select the source folder. There is some weirdness with cucumber-jvm wherein features can be copied to the target folder, doubling the amount of features.
+3. (Optionally) Filter the report by entering a tag in the filter area,
+![Filter Text box](https://i.imgur.com/cDS9V57.png)
+then click the filter button.
+![Filter Buitton](https://i.imgur.com/mOwgdzA.png)
 3. (Optionally) Save the report using the Save (floppy disk) icon and selecting a file to save the report in.
-
+![Save Button](https://i.imgur.com/fUZOYww.png)
 ---
 
 ### Editing Feature Files
